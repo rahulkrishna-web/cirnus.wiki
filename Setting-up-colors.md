@@ -5,6 +5,7 @@ Secondary Color used to highlight the less critical information, such as subhead
 ## Neutral Colors
 Neutral Color will most likely use for text and background but particularly in colorful sections of the site to help tone it down and refocus the eye.
 ## Colors Setting
+
 `
 "colors": {
       "name": "Colors",
